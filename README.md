@@ -125,3 +125,11 @@ tools/render-managed.sh <版のコミット> <版のタグ> <アプリのリポ�
 - 既定のブランチは `develop`。直しは PR で入れ、merge commit でマージする
 - タグ `v<major>.<minor>.<patch>` は、develop にマージした後に、[CHANGELOG.md](CHANGELOG.md) に変更点を書いてから付ける。タグは動かせない・消せない（ルールセット）
 - 呼ぶ側を直さないと動かない変更（入力・Secrets の名前・設定の形）は major を上げる
+
+## License
+
+© 2026 Takumi Muraishi. All rights reserved. 詳しくは [LICENSE](LICENSE) を見てください。
+
+- リポジトリは CI のために public にしていますが、オープンソースではありません。ソースコードと文書の複製、改変、再配布は、書面での許可がない限りできません
+- フォントや音、Swift package など第三者の素材は、それぞれのライセンスのままです
+- 2026 年 12 月 3 日にこの表示を入れる前の版は MIT License でした。その許諾は当時の版だけのもので、以降の版には及びません
